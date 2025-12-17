@@ -1,0 +1,98 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{53B0AF9F-BB3A-42E2-B00D-384FCE08C8E2}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SkyMavis.AxieMixer</RootNamespace>
+    <AssemblyName>SkyMavis.AxieMixer</AssemblyName>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <TargetFrameworkIdentifier>.NETStandard</TargetFrameworkIdentifier>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Core">
+      <HintPath>..\..\origin-prod-win-0.11.13-1475\AxieInfinity-Origins_Data\Managed\System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics">
+      <HintPath>..\..\origin-prod-win-0.11.13-1475\AxieInfinity-Origins_Data\Managed\System.Numerics.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AnimationHeader.cs" />
+    <Compile Include="AxieBodySample.cs" />
+    <Compile Include="AxieBodyStructure.cs" />
+    <Compile Include="AxieGenesStuff.cs" />
+    <Compile Include="AxieMixerStuff.cs" />
+    <Compile Include="AxiePartGroupStructure.cs" />
+    <Compile Include="AxiePartSample.cs" />
+    <Compile Include="AxiePartStructure.cs" />
+    <Compile Include="AxiePartType.cs" />
+    <Compile Include="AxieSkinColor.cs" />
+    <Compile Include="BoneComboType.cs" />
+    <Compile Include="CharacterClass.cs" />
+    <Compile Include="Extensions\AxieGenesStuffExtensions.cs" />
+    <Compile Include="Extensions\BitExtractor.cs" />
+    <Compile Include="IAxieGenesStuff.cs" />
+    <Compile Include="IAxieMixerStuff.cs" />
+    <Compile Include="ISampleEntryData.cs" />
+    <Compile Include="MixedSkeletonData.cs" />
+    <Compile Include="MixedSlotData.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SampleAnimationBoneData.cs" />
+    <Compile Include="SampleAnimationBoneRotateData.cs" />
+    <Compile Include="SampleAnimationBoneTransformData.cs" />
+    <Compile Include="SampleAnimationData.cs" />
+    <Compile Include="SampleAnimationDrawOrderData.cs" />
+    <Compile Include="SampleAnimationdrawOrderOffsetData.cs" />
+    <Compile Include="SampleAnimationEventData.cs" />
+    <Compile Include="SampleAnimationSlotAttachmentData.cs" />
+    <Compile Include="SampleAnimationSlotColorData.cs" />
+    <Compile Include="SampleAnimationSlotData.cs" />
+    <Compile Include="SampleBaseAnimationTimeData.cs" />
+    <Compile Include="SampleBoneData.cs" />
+    <Compile Include="SampleEventValueData.cs" />
+    <Compile Include="SampleIkData.cs" />
+    <Compile Include="SampleJSONLoader.cs" />
+    <Compile Include="SampleSkeletonData.cs" />
+    <Compile Include="SampleSkinAttachmentData.cs" />
+    <Compile Include="SampleSkinData.cs" />
+    <Compile Include="SampleSlotData.cs" />
+    <Compile Include="SimpleJSON\JSON.cs" />
+    <Compile Include="SimpleJSON\JSONArray.cs" />
+    <Compile Include="SimpleJSON\JSONBool.cs" />
+    <Compile Include="SimpleJSON\JSONLazyCreator.cs" />
+    <Compile Include="SimpleJSON\JSONNode.cs" />
+    <Compile Include="SimpleJSON\JSONNull.cs" />
+    <Compile Include="SimpleJSON\JSONNumber.cs" />
+    <Compile Include="SimpleJSON\JSONObject.cs" />
+    <Compile Include="SimpleJSON\JSONString.cs" />
+    <Compile Include="SimpleJSON\JSONTextMode.cs" />
+    <Compile Include="SplatSkeletonMixer.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Session SID="2" BitFlags="2100">
+  <SessionTimers ClientConnected="2025-12-14T19:36:38.5685486-03:00" ClientBeginRequest="2025-12-14T19:36:38.5925979-03:00" GotRequestHeaders="2025-12-14T19:36:38.6018622-03:00" ClientDoneRequest="2025-12-14T19:36:38.6080917-03:00" GatewayTime="0" DNSTime="40" TCPConnectTime="21" HTTPSHandshakeTime="51" ServerConnected="2025-12-14T19:36:38.6754511-03:00" FiddlerBeginRequest="2025-12-14T19:36:38.6754511-03:00" ServerGotRequest="2025-12-14T19:36:38.6754511-03:00" ServerBeginResponse="0001-01-01T00:00:00" GotResponseHeaders="0001-01-01T00:00:00" ServerDoneResponse="0001-01-01T00:00:00" ClientBeginResponse="2025-12-14T19:36:38.6754511-03:00" ClientDoneResponse="2025-12-14T19:36:38.6754511-03:00" />
+  <PipeInfo />
+  <TunnelInfo BytesEgress="0" BytesIngress="0" />
+  <SessionFlags>
+    <SessionFlag N="https-client-version" V="None" />
+    <SessionFlag N="x-supported-client-tls-protocols" V="16320" />
+    <SessionFlag N="x-egressport" V="55496" />
+    <SessionFlag N="x-responsebodytransferlength" V="0" />
+    <SessionFlag N="x-clientport" V="55495" />
+    <SessionFlag N="x-clientip" V="127.0.0.1" />
+    <SessionFlag N="https-client-sessionid" V="31 EF DF 3F 1B 1B 04 F1 B6 77 10 2A 96 3A 23 8A 0D C1 FA 65 AB 97 29 E9 9A 69 58 9D 52 11 9F 84" />
+    <SessionFlag N="x-hostip" V="46.151.194.98" />
+    <SessionFlag N="x-processinfo" V="anydesk:5628" />
+    <SessionFlag N="x-supported-client-alpn" V="anydesk/9.6.5/windows" />
+  </SessionFlags>
+</Session>

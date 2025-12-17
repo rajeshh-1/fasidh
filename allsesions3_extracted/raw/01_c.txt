@@ -1,0 +1,8 @@
+GET https://api.getfiddler.com/fc/latest?ver=5.0.20253.3311&tele=true&meta=true HTTP/1.1
+User-Agent: Fiddler/5.0.20253.3311 (.NET 4.8; WinNT 10.0.19045.0; pt-BR; 8xAMD64; Auto Update; Full Instance; Extensions: APITesting, AutoSaveExt, EventLog, FiddlerOrchestraAddon, HostsFile, RulesTab2, SAZClipboardFactory, SimpleFilter, Timeline)
+Pragma: no-cache
+Host: api.getfiddler.com
+Accept-Language: pt-BR
+Accept-Encoding: gzip, deflate
+Connection: close
+

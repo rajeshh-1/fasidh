@@ -1,0 +1,201 @@
+HTTP/1.1 200 OK
+Content-Type: application/json
+X-GUploader-UploadID: AHVrFxMERip7kARx1Pwcxyv42rub8Dlt_AL_Y3LPYnmUpTlCpEpSnZ-bC9rKxHF-YieObbY
+Expires: Sun, 14 Dec 2025 23:36:40 GMT
+Date: Sun, 14 Dec 2025 22:36:40 GMT
+Cache-Control: public, max-age=3600
+Last-Modified: Wed, 29 Oct 2025 09:08:49 GMT
+ETag: "b738250f3c9fcf87acd268c2327c3692"
+x-goog-generation: 1761728929400126
+x-goog-metageneration: 1
+x-goog-stored-content-encoding: identity
+x-goog-stored-content-length: 5837
+x-goog-hash: crc32c=wa+TsA==
+x-goog-hash: md5=tzglDzyfz4es0mjCMnw2kg==
+x-goog-storage-class: STANDARD
+Accept-Ranges: bytes
+Content-Length: 5837
+Server: UploadServer
+Alt-Svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+
+{
+    "env": {
+        "common": {
+            "tooltipStickToEdgeForPC": true,
+            "enableJugglingPolicy": false,
+            "lockRoguelike": true,
+            "excludeEquipRuneRegexes": [
+                "s12$",
+                "s12_nft$",
+                "s12_nondec$"
+            ],
+            "excludeEquipCharmRegexes": [
+                "s12$",
+                "s12_nft$",
+                "s12_nondec$"
+            ]
+        },
+        "pubnub": {
+            "subscribeKey": ""
+        },
+        "gauntlet": {
+            "bgAddress": "bg/bg_gauntlet",
+            "bgPrefab": false
+        },
+        "homeBanners": [
+            {
+                "id": 4,
+                "enable": true,
+                "priority": -1,
+                "showTime": 9999,
+                "startDate": "3/31/2024 13:00:00",
+                "endDate": "3/31/2024 18:00:00",
+                "backgroundImage": "https://storage.googleapis.com/axie-game-assets/origin/common/banner-event-cyan.png",
+                "mainImage": "https://storage.googleapis.com/axie-game-assets/origin/common/twitch-1.png",
+                "title1": "Axie\non Twitch",
+                "title2": null,
+                "actionType": "OpenLink",
+                "actionData": "https://www.twitch.tv/axieinfinity"
+            }
+        ],
+        "store": {
+            "android": "https://hub.skymavis.com/games/origins",
+            "iOS": "https://hub.skymavis.com/games/origins",
+            "standalone": "https://hub.skymavis.com/games/origins"
+        },
+        "unequipAllConfig": {
+            "configs": [
+                {
+                    "id": "season_12.5",
+                    "startTime": 1745379000,
+                    "endTime": 1747195200,
+                    "title": "rune_charm_unequipped_notice_title",
+                    "content": "rune_charm_unequipped_notice",
+                    "actionBtnPath": "Panel:ShopView:origins_minishop:mini_shop_rune_charm"
+                }
+            ]
+        },
+        "spriteAsset": {
+            "groups": {
+                "icon": {
+                    "metrics": {
+                        "arrow": {
+                            "bearingY": -13,
+                            "scale": 1
+                        },
+                        "axp": {
+                            "bearingY": -7,
+                            "scale": 1
+                        }
+                    }
+                }
+            }
+        },
+        "dynamicUi": {
+            "enable": true,
+            "views": [
+                {
+                    "root": "PvPLoadingView",
+                    "delayFrames": 0,
+                    "disables": [
+                        "SafeArea"
+                    ]
+                },
+                {
+                    "root": "UIManager",
+                    "delayFrames": 3600,
+                    "enables": [
+                        "Popup/safeArea/PvPLoadingView(Clone)/SafeArea"
+                    ]
+                },
+                {
+                    "root": "PvPLobby",
+                    "delayFrames": 1,
+                    "disables": [
+                        "ScrollViewMode/Viewport/Content/ButtonHaunted/Rewards"
+                    ]
+                },
+                {
+                    "root": "MailBox",
+                    "delayFrames": 0,
+                    "deletes": [
+                        "Background/MailContent/ButtonClaimAll/ClaimAllTxt"
+                    ],
+                    "disableComponents": {
+                        "Background/MailContent/ButtonClaimAll": "UnityEngine.UI.Button, UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null"
+                    },
+                    "removeComponents": {
+                        "Background/MailContent/ButtonClaimAll": "UnityEngine.UI.Image, UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null"
+                    }
+                }
+            ]
+        },
+        "gameModeVisualDictV2": {
+            "pve": {
+                "timeScale": 1.55
+            },
+            "blitz": null,
+            "haunted": {
+                "gameMode": "haunted",
+                "title": "blitz_mode",
+                "icon": "general/icon_haunted_house",
+                "description": "lobby_haunted_house_desc_1",
+                "nextMatch": "next_match",
+                "timeScale": 1.55
+            }
+        },
+        "battle": {
+            "bloodmoonMusic": "lunar_bloodmoon",
+            "bgs": {
+                "ranked_pvb": "battle-bg/autumn24",
+                "ranked_pvp": "battle-bg/autumn24",
+                "blitz_pvp": "battle-bg/autumn24",
+                "blitz_pvb": "battle-bg/autumn24",
+                "gauntlet": "battle-bg/autumn24"
+            },
+            "blitzStatuses": [
+                "MinorRule_ClassAdvantage_Fighter",
+                "MinorRule_ClassBonus_Fighter",
+                "MinorRule_Critical_Fighter"
+            ],
+            "dynamicActions": [
+                {
+                    "tag": 50,
+                    "actions1Tag": 0,
+                    "wireTypes": {
+                        "0": "Sized"
+                    }
+                }
+            ]
+        },
+        "leaderboard": {
+            "offSeasonEraId": 5,
+            "enableCollectible": false
+        }
+    },
+    "android": {
+        "cver": 1467,
+        "sver": 1467,
+        "rver": 1467
+    },
+    "ios": {
+        "cver": 1467,
+        "sver": 1467,
+        "rver": 1467
+    },
+    "osx": {
+        "cver": 1467,
+        "sver": 1467,
+        "rver": 1467
+    },
+    "windows": {
+        "cver": 1475,
+        "sver": 1475,
+        "rver": 1475
+    },
+    "sm": {
+        "from": 1761726900,
+        "to": 1761726900,
+        "message": "The game is in maintenance. Please come back shortly."
+    }
+}

@@ -1,0 +1,19 @@
+HTTP/1.1 200 OK
+Date: Sun, 14 Dec 2025 22:36:43 GMT
+Content-Type: application/json; charset=utf-8
+Connection: keep-alive
+etag: W/"c433030614e3c8be296bc3141eddb1f7"
+strict-transport-security: max-age=15724800; includeSubDomains
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-methods: GET, OPTIONS
+access-control-allow-headers: DNT,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Range,Authorization
+access-control-max-age: 1728000
+X-Frame-Options: allow-from https://play.axieinfinity.com/
+cf-cache-status: DYNAMIC
+vary: accept-encoding
+Server: cloudflare
+CF-RAY: 9ae12e81eba9dd84-GRU
+Content-Length: 1965
+
+{"_etag":"c433030614e3c8be296bc3141eddb1f7","_items":[{"id":"origins_minishop","name":"mini_shop_title","tabs":[{"id":"mini_shop_upgrade","name":"Shop/mini_shop_tab_name_upgrade","displayOrder":1,"osDisplays":["pc","android","ios"],"behaviorWhenEmpty":"hide"},{"id":"mini_shop_crafting","name":"Shop/mini_shop_tab_name_crafting","displayOrder":2,"osDisplays":["pc","android","ios"],"behaviorWhenEmpty":"hide"},{"id":"mini_shop_rune_charm","name":"Shop/mini_shop_tab_name_rune_charm","displayOrder":3,"osDisplays":["pc","android","ios"],"behaviorWhenEmpty":"hide"},{"id":"mini_shop_axie","name":"Shop/mini_shop_tab_name_axie","displayOrder":4,"osDisplays":["pc","android","ios"],"behaviorWhenEmpty":"hide"},{"id":"mini_shop_rougelike","name":"Shop/mini_shop_tab_name_rougelike","displayOrder":5,"osDisplays":["pc","android","ios"],"behaviorWhenEmpty":"hide"},{"id":"mini_shop_scrap","name":"Shop/mini_shop_tab_name_scrap","displayOrder":6,"osDisplays":["pc","android","ios"],"behaviorWhenEmpty":"hide"},{"id":"mini_shop_summer","name":"Shop/mini_shop_tab_name_summer","displayOrder":7,"osDisplays":["pc","android","ios"],"behaviorWhenEmpty":"hide"},{"id":"mini_shop_cosmetic","name":"Shop/mini_shop_tab_name_cosmetic","displayOrder":8,"osDisplays":["pc","android","ios"],"behaviorWhenEmpty":"hide"},{"id":"mini_shop_haunted","name":"Shop/mini_shop_tab_name_haunted","displayOrder":9,"osDisplays":["pc","android","ios"],"behaviorWhenEmpty":"hide"},{"id":"mini_shop_gauntlet","name":"Shop/mini_shop_tab_name_gauntlet","displayOrder":10,"osDisplays":["pc","android","ios"],"behaviorWhenEmpty":"hide"},{"id":"mini_shop_check_in","name":"Shop/mini_shop_tab_name_check_in","displayOrder":11,"osDisplays":["pc","android","ios"],"behaviorWhenEmpty":"hide"}],"icon":"general/icon_shop_red.png","banner":"","defaultState":"normal","osDisplays":["pc","android","ios"],"_etag":"591927d1e7f1e108176ce63a89abdd3a"}],"_metadata":{"limit":100,"offset":0,"total":1,"hasNext":false}}

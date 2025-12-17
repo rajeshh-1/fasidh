@@ -1,0 +1,19 @@
+HTTP/1.1 200 OK
+Date: Sun, 14 Dec 2025 22:36:45 GMT
+Content-Type: application/json; charset=utf-8
+Connection: keep-alive
+etag: W/"079924f30dc9fe2d157864484381900e"
+strict-transport-security: max-age=15724800; includeSubDomains
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-methods: GET, OPTIONS
+access-control-allow-headers: DNT,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Range,Authorization
+access-control-max-age: 1728000
+X-Frame-Options: allow-from https://play.axieinfinity.com/
+cf-cache-status: DYNAMIC
+vary: accept-encoding
+Server: cloudflare
+CF-RAY: 9ae12e8ddb114bbe-GRU
+Content-Length: 801
+
+{"_etag":"079924f30dc9fe2d157864484381900e","_items":[{"id":1765337400,"date":1765337400,"status":"claimed","_etag":"0bee21301688046cd7c54629dbbc9e06"},{"id":1765423800,"date":1765423800,"status":"claimed","_etag":"261750ab625f53a13606880784f1d23a"},{"id":1765510200,"date":1765510200,"status":"claimed","_etag":"466636034b2e67e37777ec54b0b8ce65"},{"id":1765596600,"date":1765596600,"status":"claimed","_etag":"3591e6eec057f304afa3cf24cf4f48b7"},{"id":1765683000,"date":1765683000,"status":"claimed","_etag":"bfa96e28bda21ab1a6bf5bf8aefca368"},{"id":1765769400,"date":1765769400,"status":"unclaimable","_etag":"2d090cd3851111639634339d9b8d30d0"},{"id":1765855800,"date":1765855800,"status":"unclaimable","_etag":"b12f9bff94300fea7a8ba0541af6daf0"}],"_metadata":{"limit":7,"offset":0,"hasNext":false}}

@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Session SID="32" BitFlags="19">
+  <SessionTimers ClientConnected="2025-12-14T19:36:43.2375479-03:00" ClientBeginRequest="2025-12-14T19:36:43.3661307-03:00" GotRequestHeaders="2025-12-14T19:36:43.3661307-03:00" ClientDoneRequest="2025-12-14T19:36:43.3661307-03:00" GatewayTime="0" DNSTime="0" TCPConnectTime="0" HTTPSHandshakeTime="0" ServerConnected="2025-12-14T19:36:43.2592724-03:00" FiddlerBeginRequest="2025-12-14T19:36:43.3661307-03:00" ServerGotRequest="2025-12-14T19:36:43.3661307-03:00" ServerBeginResponse="2025-12-14T19:36:43.7242102-03:00" GotResponseHeaders="2025-12-14T19:36:43.7242187-03:00" ServerDoneResponse="2025-12-14T19:36:43.7242187-03:00" ClientBeginResponse="2025-12-14T19:36:43.7242187-03:00" ClientDoneResponse="2025-12-14T19:36:43.7242187-03:00" />
+  <PipeInfo CltReuse="true" Reused="true" />
+  <SessionFlags>
+    <SessionFlag N="https-client-version" V="Tls12" />
+    <SessionFlag N="x-supported-client-tls-protocols" V="0" />
+    <SessionFlag N="x-egressport" V="55515" />
+    <SessionFlag N="x-responsebodytransferlength" V="325" />
+    <SessionFlag N="x-clientport" V="55511" />
+    <SessionFlag N="x-clientip" V="127.0.0.1" />
+    <SessionFlag N="x-serversocket" V="REUSE ServerPipe#15" />
+    <SessionFlag N="x-hostip" V="2606:4700:10::ac42:9a1d" />
+    <SessionFlag N="x-processinfo" V="axieinfinity-origins:18160" />
+  </SessionFlags>
+</Session>

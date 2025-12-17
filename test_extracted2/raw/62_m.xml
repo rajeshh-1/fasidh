@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Session SID="62" BitFlags="2100">
+  <SessionTimers ClientConnected="2025-12-14T18:55:12.9649435-03:00" ClientBeginRequest="2025-12-14T18:55:12.9699307-03:00" GotRequestHeaders="2025-12-14T18:55:12.9699307-03:00" ClientDoneRequest="2025-12-14T18:55:12.9699307-03:00" GatewayTime="0" DNSTime="73" TCPConnectTime="30" HTTPSHandshakeTime="49" ServerConnected="2025-12-14T18:55:13.0746223-03:00" FiddlerBeginRequest="2025-12-14T18:55:13.0746223-03:00" ServerGotRequest="2025-12-14T18:55:13.0746223-03:00" ServerBeginResponse="0001-01-01T00:00:00" GotResponseHeaders="0001-01-01T00:00:00" ServerDoneResponse="0001-01-01T00:00:00" ClientBeginResponse="2025-12-14T18:55:13.0746223-03:00" ClientDoneResponse="2025-12-14T18:55:13.0746223-03:00" />
+  <PipeInfo />
+  <TunnelInfo BytesEgress="0" BytesIngress="0" />
+  <SessionFlags>
+    <SessionFlag N="https-client-version" V="None" />
+    <SessionFlag N="x-supported-client-tls-protocols" V="15360" />
+    <SessionFlag N="x-egressport" V="54656" />
+    <SessionFlag N="x-responsebodytransferlength" V="0" />
+    <SessionFlag N="x-clientport" V="54655" />
+    <SessionFlag N="https-client-snihostname" V="cache.api.intel.com" />
+    <SessionFlag N="x-clientip" V="127.0.0.1" />
+    <SessionFlag N="https-client-sessionid" V="ED 0C 47 87 F1 EA D3 AA CD 8A 47 8C 6E 92 0D 71 4F EC 67 8E A0 03 D2 AE 96 49 F8 66 B1 CA 89 93" />
+    <SessionFlag N="x-hostip" V="2600:1419:6a00:a81::a87" />
+    <SessionFlag N="x-processinfo" V="intelsoftwareassetmanagerservice:11536" />
+    <SessionFlag N="x-supported-client-alpn" V="http/1.1" />
+  </SessionFlags>
+</Session>

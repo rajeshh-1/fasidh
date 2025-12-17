@@ -1,0 +1,33 @@
+HTTP/1.1 200 Connection Established
+FiddlerGateway: Direct
+StartTime: 19:37:00.763
+Connection: close
+
+Encrypted HTTPS traffic flows through this CONNECT tunnel. HTTPS Decryption is enabled in Fiddler, so decrypted sessions running in this tunnel will be shown in the Web Sessions list.
+
+Secure Protocol: Tls12
+Cipher: Aes128 128bits
+Hash Algorithm: Sha256 ?bits
+Key Exchange: ECDHE_RSA (0xae06) 255bits
+
+== Server Certificate ==========
+[Subject]
+  OU=bundled on purpose, O=ENABLES HTTP2, CN=localhost
+
+[Issuer]
+  OU=bundled on purpose, O=ENABLES HTTP2, CN=localhost
+
+[Serial Number]
+  56845D753953161DFEB2145EEA0E2448BA369F43
+
+[Not Before]
+  04/09/2025 17:55:04
+
+[Not After]
+  04/09/2026 17:55:04
+
+[Thumbprint]
+  D70B72D7D32728EC96B0CD069958D1FFD0A2A26A
+
+[SubjectAltNames]
+localhost, 127.0.0.1

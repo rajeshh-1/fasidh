@@ -1,0 +1,20 @@
+POST https://127.0.0.1:54963/exa.language_server_pb.LanguageServerService/GetCommandModelConfigs HTTP/1.1
+Host: 127.0.0.1:54963
+Connection: keep-alive
+Content-Length: 377
+x-codeium-csrf-token: 976d61ee-e141-4106-ae50-96c31daa321c
+sec-ch-ua-platform: "Windows"
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Antigravity/1.104.0 Chrome/138.0.7204.235 Electron/37.3.1 Safari/537.36
+sec-ch-ua: "Not)A;Brand";v="8", "Chromium";v="138"
+content-type: application/json
+sec-ch-ua-mobile: ?0
+connect-protocol-version: 1
+Accept: */*
+Origin: vscode-file://vscode-app
+Sec-Fetch-Site: cross-site
+Sec-Fetch-Mode: cors
+Sec-Fetch-Dest: empty
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US
+
+{"metadata":{"ideName":"antigravity","apiKey":"ya29.a0Aa7pCA8NjU62FLbgfpUEdKbywkTW_jU_O7bD1rVmvZ7j6o_FWBFf4l7RxrLA98GQ1h70vitQOEZ4M5trgNBNuO6wXSzflaLf3U5FNeJGPywG-t1MkvGje2Yn06CgUl1bk6tYHROL_28AkDLZX8iz4pjU9uXilpu4VicH0K-kk8QOQ3SgLHKfogGdYdPTZM7TbfIbvc21rnAqfQaCgYKAfYSARcSFQHGX2MigEh3E3xMVYJ5PvkYtkI1KA0213","locale":"en","ideVersion":"1.11.17","extensionName":"antigravity"}}

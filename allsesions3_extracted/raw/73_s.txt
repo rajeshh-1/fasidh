@@ -1,0 +1,19 @@
+HTTP/1.1 200 OK
+Date: Sun, 14 Dec 2025 22:36:48 GMT
+Content-Type: application/json; charset=utf-8
+Connection: keep-alive
+etag: W/"850d77d79f61068d205c22d385664ca7"
+strict-transport-security: max-age=15724800; includeSubDomains
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-methods: GET, OPTIONS
+access-control-allow-headers: DNT,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Range,Authorization
+access-control-max-age: 1728000
+X-Frame-Options: allow-from https://play.axieinfinity.com/
+cf-cache-status: DYNAMIC
+vary: accept-encoding
+Server: cloudflare
+CF-RAY: 9ae12ea17f9ba5bd-GRU
+Content-Length: 368
+
+{"userID":"1f0c62ca-4438-6ea9-93f3-9e820edc8cb1","name":"Lunacian #1","roninAddress":"0xef0d1d818d90570706a676bc70a1ab9c995cf24d","rank":"Dragon","tier":4,"isScholar":false,"banUntil":0,"lastOnline":1765751694,"updatedAt":1765751694,"addresses":[{"address":"0xef0d1d818d90570706a676bc70a1ab9c995cf24d","type":"seedphrase"}],"_etag":"850d77d79f61068d205c22d385664ca7"}

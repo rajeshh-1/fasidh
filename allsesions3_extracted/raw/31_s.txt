@@ -1,0 +1,19 @@
+HTTP/1.1 200 OK
+Date: Sun, 14 Dec 2025 22:36:43 GMT
+Content-Type: application/json; charset=utf-8
+Connection: keep-alive
+etag: W/"06fd25912971f8a17e70a6d4df961645"
+strict-transport-security: max-age=15724800; includeSubDomains
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-methods: GET, OPTIONS
+access-control-allow-headers: DNT,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Range,Authorization
+access-control-max-age: 1728000
+X-Frame-Options: allow-from https://play.axieinfinity.com/
+cf-cache-status: DYNAMIC
+vary: accept-encoding
+Server: cloudflare
+CF-RAY: 9ae12e81ed48f1cb-GRU
+Content-Length: 518
+
+{"_etag":"06fd25912971f8a17e70a6d4df961645","_items":[{"userID":"1f05d065-7a21-68a2-8de0-791117d4fed7","name":"Lunacian #0","rank":"Dragon","tier":4,"topRank":71889,"vstar":1541,"avatar":null,"_etag":"a483a0b379769bea7ec9503a8ac0c1e1"},{"userID":"1ec9eb7e-5364-647d-a60c-ae350dc701db","name":"Clein | BinaryAssets","rank":"Challenger","tier":0,"topRank":1,"vstar":2536,"avatar":"shufen_20k;s13_lotus_petal","_etag":"a483a0b379769bea7ec9503a8ac0c1e1"}],"_metadata":{"limit":1,"offset":0,"total":199649,"hasNext":true}}

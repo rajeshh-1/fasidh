@@ -1,0 +1,11 @@
+POST https://graphql-gateway.axieinfinity.com/graphql HTTP/1.1
+Host: graphql-gateway.axieinfinity.com
+User-Agent: UnityPlayer/2021.3.42f1 (UnityWebRequest/1.0, libcurl/8.5.0-DEV)
+Accept: */*
+Accept-Encoding: deflate, gzip
+Content-Type: application/json
+x-origins-version: 0.11.13
+X-Unity-Version: 2021.3.42f1
+Content-Length: 272
+
+{"query":"query QueryBadge($ownerFilter: BadgeOwnerFilter) { badges(ownerFilter: $ownerFilter) { results { id description obtainedAt imageUrl name } } }","variables":{"ownerFilter":{"obtained":true,"owner":"0x68293a4d7666754e339d2e0e6947a0eaceaed8e6","unobtained":false}}}

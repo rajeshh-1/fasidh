@@ -1,0 +1,11 @@
+POST https://x.skymavis.com/track HTTP/1.1
+Host: x.skymavis.com
+User-Agent: UnityPlayer/2021.3.42f1 (UnityWebRequest/1.0, libcurl/8.5.0-DEV)
+Accept: */*
+Accept-Encoding: deflate, gzip
+Content-Type: application/json
+Authorization: Basic eWNOU0dNS3pFY1hzTXBTTXpqbUM2dFZDYmpiYVFUa3M6
+X-Unity-Version: 2021.3.42f1
+Content-Length: 1140
+
+{"events":[{"type":"identify","data":{"user_properties":{"ronin_address":"0x68293a4d7666754e339d2e0e6947a0eaceaed8e6","language":"pt","quality":null,"avatar":"0","border":"0"},"event":"login","ref":"root","uuid":"b89a59a2-b260-4f96-91cc-207e59f610ef","timestamp":"2025-12-14 21:55:11","user_id":"1f05d065-7a21-68a2-8de0-791117d4fed7","session_id":"94dbe49e-4694-4bac-abac-8dee029f9f57","build_version":"0.11.13-1475::Win","device_name":"G3 3590 (Dell Inc.)","device_id":"df7fa2aebc7989fe196324e677f1eb7b693b7272","platform_name":"WindowsPlayer","platform_version":"Windows 10  (10.0.19045) 64bit","internet_type":"wifi_or_cable"}},{"type":"screen","data":{"screen":"lobby_home","event":"lobby_home","ref":"login","uuid":"e8803b53-35eb-46e8-93d5-918a2905470c","timestamp":"2025-12-14 21:55:13","user_id":"1f05d065-7a21-68a2-8de0-791117d4fed7","session_id":"94dbe49e-4694-4bac-abac-8dee029f9f57","build_version":"0.11.13-1475::Win","device_name":"G3 3590 (Dell Inc.)","device_id":"df7fa2aebc7989fe196324e677f1eb7b693b7272","platform_name":"WindowsPlayer","platform_version":"Windows 10  (10.0.19045) 64bit","internet_type":"wifi_or_cable"}}]}

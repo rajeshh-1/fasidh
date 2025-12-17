@@ -1,0 +1,8 @@
+HTTP/1.1 204 No Content
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Headers: connect-protocol-version,content-type,x-codeium-csrf-token
+Access-Control-Allow-Methods: POST
+Access-Control-Allow-Origin: vscode-file://vscode-app
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+Date: Sun, 14 Dec 2025 22:37:27 GMT
+

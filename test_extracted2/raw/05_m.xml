@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Session SID="5" BitFlags="2100">
+  <SessionTimers ClientConnected="2025-12-14T18:55:06.9569207-03:00" ClientBeginRequest="2025-12-14T18:55:06.9619075-03:00" GotRequestHeaders="2025-12-14T18:55:06.9619075-03:00" ClientDoneRequest="2025-12-14T18:55:06.9619075-03:00" GatewayTime="0" DNSTime="40" TCPConnectTime="22" HTTPSHandshakeTime="113" ServerConnected="2025-12-14T18:55:07.0244408-03:00" FiddlerBeginRequest="2025-12-14T18:55:07.0244408-03:00" ServerGotRequest="2025-12-14T18:55:07.0244408-03:00" ServerBeginResponse="0001-01-01T00:00:00" GotResponseHeaders="0001-01-01T00:00:00" ServerDoneResponse="0001-01-01T00:00:00" ClientBeginResponse="2025-12-14T18:55:07.0244408-03:00" ClientDoneResponse="2025-12-14T18:55:07.0244408-03:00" />
+  <PipeInfo />
+  <TunnelInfo BytesEgress="0" BytesIngress="0" />
+  <SessionFlags>
+    <SessionFlag N="https-client-version" V="Tls12" />
+    <SessionFlag N="x-supported-client-tls-protocols" V="0" />
+    <SessionFlag N="x-egressport" V="54606" />
+    <SessionFlag N="x-responsebodytransferlength" V="0" />
+    <SessionFlag N="x-clientport" V="54605" />
+    <SessionFlag N="https-server-version" V="Tls12" />
+    <SessionFlag N="https-client-snihostname" V="storage.googleapis.com" />
+    <SessionFlag N="x-clientip" V="127.0.0.1" />
+    <SessionFlag N="https-client-sessionid" V="empty" />
+    <SessionFlag N="x-hostip" V="2800:3f0:4001:845::201b" />
+    <SessionFlag N="x-processinfo" V="axieinfinity-origins:20516" />
+    <SessionFlag N="https-server-cipher" V="Aes256 256bits" />
+  </SessionFlags>
+</Session>

@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Session SID="27" BitFlags="2100">
+  <SessionTimers ClientConnected="2025-12-14T18:55:11.6136934-03:00" ClientBeginRequest="2025-12-14T18:55:11.6146927-03:00" GotRequestHeaders="2025-12-14T18:55:11.6146927-03:00" ClientDoneRequest="2025-12-14T18:55:11.6146927-03:00" GatewayTime="0" DNSTime="0" TCPConnectTime="26" HTTPSHandshakeTime="26" ServerConnected="2025-12-14T18:55:11.6406221-03:00" FiddlerBeginRequest="2025-12-14T18:55:11.6406221-03:00" ServerGotRequest="2025-12-14T18:55:11.6406221-03:00" ServerBeginResponse="0001-01-01T00:00:00" GotResponseHeaders="0001-01-01T00:00:00" ServerDoneResponse="0001-01-01T00:00:00" ClientBeginResponse="2025-12-14T18:55:11.6406221-03:00" ClientDoneResponse="2025-12-14T18:55:11.6416192-03:00" />
+  <PipeInfo />
+  <TunnelInfo BytesEgress="0" BytesIngress="0" />
+  <SessionFlags>
+    <SessionFlag N="https-client-version" V="Tls12" />
+    <SessionFlag N="x-supported-client-tls-protocols" V="0" />
+    <SessionFlag N="x-egressport" V="54646" />
+    <SessionFlag N="x-responsebodytransferlength" V="0" />
+    <SessionFlag N="x-clientport" V="54644" />
+    <SessionFlag N="https-server-version" V="Tls12" />
+    <SessionFlag N="https-client-snihostname" V="game-api-origin.skymavis.com" />
+    <SessionFlag N="x-clientip" V="127.0.0.1" />
+    <SessionFlag N="https-client-sessionid" V="empty" />
+    <SessionFlag N="x-hostip" V="2606:4700:10::6814:11b0" />
+    <SessionFlag N="x-processinfo" V="axieinfinity-origins:20516" />
+    <SessionFlag N="https-server-cipher" V="Aes128 128bits" />
+  </SessionFlags>
+</Session>

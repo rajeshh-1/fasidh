@@ -1,0 +1,19 @@
+HTTP/1.1 200 OK
+Date: Sun, 14 Dec 2025 22:36:45 GMT
+Content-Type: application/json; charset=utf-8
+Connection: keep-alive
+etag: W/"a57976e32491946d06cd4026373347d8"
+strict-transport-security: max-age=15724800; includeSubDomains
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-methods: GET, OPTIONS
+access-control-allow-headers: DNT,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Range,Authorization
+access-control-max-age: 1728000
+X-Frame-Options: allow-from https://play.axieinfinity.com/
+cf-cache-status: DYNAMIC
+vary: accept-encoding
+Server: cloudflare
+CF-RAY: 9ae12e8bea50a5bd-GRU
+Content-Length: 1549
+
+{"_etag":"a57976e32491946d06cd4026373347d8","_items":[{"date":"2025-12-08","dateTimestamp":1765152000,"isClaimed":false,"_etag":"703e4f6a865a1b6594d7a06c5b81fa7e"},{"date":"2025-12-09","dateTimestamp":1765238400,"isClaimed":false,"_etag":"703e4f6a865a1b6594d7a06c5b81fa7e"},{"date":"2025-12-10","dateTimestamp":1765324800,"isClaimed":false,"_etag":"703e4f6a865a1b6594d7a06c5b81fa7e"},{"date":"2025-12-11","dateTimestamp":1765411200,"isClaimed":false,"_etag":"703e4f6a865a1b6594d7a06c5b81fa7e"},{"date":"2025-12-12","dateTimestamp":1765497600,"isClaimed":false,"_etag":"703e4f6a865a1b6594d7a06c5b81fa7e"},{"date":"2025-12-13","dateTimestamp":1765584000,"isClaimed":false,"_etag":"703e4f6a865a1b6594d7a06c5b81fa7e"},{"date":"2025-12-14","dateTimestamp":1765670400,"isClaimed":false,"_etag":"703e4f6a865a1b6594d7a06c5b81fa7e"},{"date":"2025-12-15","dateTimestamp":1765756800,"isClaimed":false,"_etag":"703e4f6a865a1b6594d7a06c5b81fa7e"},{"date":"2025-12-16","dateTimestamp":1765843200,"isClaimed":false,"_etag":"703e4f6a865a1b6594d7a06c5b81fa7e"},{"date":"2025-12-17","dateTimestamp":1765929600,"isClaimed":false,"_etag":"703e4f6a865a1b6594d7a06c5b81fa7e"},{"date":"2025-12-18","dateTimestamp":1766016000,"isClaimed":false,"_etag":"703e4f6a865a1b6594d7a06c5b81fa7e"},{"date":"2025-12-19","dateTimestamp":1766102400,"isClaimed":false,"_etag":"703e4f6a865a1b6594d7a06c5b81fa7e"},{"date":"2025-12-20","dateTimestamp":1766188800,"isClaimed":false,"_etag":"703e4f6a865a1b6594d7a06c5b81fa7e"}],"_metadata":{"limit":14,"offset":0,"total":13,"hasNext":false}}

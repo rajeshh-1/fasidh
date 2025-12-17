@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Session SID="76" BitFlags="2100">
+  <SessionTimers ClientConnected="2025-12-14T19:37:00.7577875-03:00" ClientBeginRequest="2025-12-14T19:37:00.7627831-03:00" GotRequestHeaders="2025-12-14T19:37:00.7627831-03:00" ClientDoneRequest="2025-12-14T19:37:00.7627831-03:00" GatewayTime="0" DNSTime="0" TCPConnectTime="0" HTTPSHandshakeTime="1617" ServerConnected="2025-12-14T19:37:00.7627831-03:00" FiddlerBeginRequest="2025-12-14T19:37:00.7627831-03:00" ServerGotRequest="2025-12-14T19:37:00.7627831-03:00" ServerBeginResponse="0001-01-01T00:00:00" GotResponseHeaders="0001-01-01T00:00:00" ServerDoneResponse="0001-01-01T00:00:00" ClientBeginResponse="2025-12-14T19:37:00.7633737-03:00" ClientDoneResponse="2025-12-14T19:37:00.7633737-03:00" />
+  <PipeInfo />
+  <TunnelInfo BytesEgress="0" BytesIngress="0" />
+  <SessionFlags>
+    <SessionFlag N="https-server-cipher" V="Aes128 128bits" />
+    <SessionFlag N="https-client-version" V="Tls12" />
+    <SessionFlag N="x-supported-client-tls-protocols" V="15360" />
+    <SessionFlag N="x-egressport" V="55556" />
+    <SessionFlag N="x-responsebodytransferlength" V="0" />
+    <SessionFlag N="x-clientport" V="55555" />
+    <SessionFlag N="https-server-version" V="Tls12" />
+    <SessionFlag N="x-clientip" V="127.0.0.1" />
+    <SessionFlag N="https-client-sessionid" V="56 22 00 00 EB B6 95 A6 4F 73 37 4E 68 86 AC 1E C7 52 14 57 18 61 47 0D 6B 2D 1F 41 DC 48 92 EE" />
+    <SessionFlag N="x-hostip" V="127.0.0.1" />
+    <SessionFlag N="x-processinfo" V="antigravity:3616" />
+    <SessionFlag N="x-supported-client-alpn" V="h2, http/1.1" />
+  </SessionFlags>
+</Session>

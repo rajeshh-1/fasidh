@@ -1,0 +1,7 @@
+GET https://storage.googleapis.com/origin-production/addr2/StandaloneWindows64/catalog_1.0.hash?v=134102229099213421 HTTP/1.1
+Host: storage.googleapis.com
+User-Agent: UnityPlayer/2021.3.42f1 (UnityWebRequest/1.0, libcurl/8.5.0-DEV)
+Accept: */*
+Accept-Encoding: deflate, gzip
+X-Unity-Version: 2021.3.42f1
+

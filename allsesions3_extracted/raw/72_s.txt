@@ -1,0 +1,20 @@
+HTTP/1.1 200 OK
+Date: Sun, 14 Dec 2025 22:36:47 GMT
+Content-Type: application/json
+Connection: keep-alive
+x-ratelimit-remaining-minute: 297
+x-ratelimit-limit-minute: 300
+ratelimit-remaining: 297
+ratelimit-reset: 13
+ratelimit-limit: 300
+vary: origin
+vary: Origin
+vary: accept-encoding
+access-control-allow-credentials: true
+access-control-expose-headers: X-Auth-Token
+cf-cache-status: DYNAMIC
+Server: cloudflare
+CF-RAY: 9ae12e9e5827ad4a-GRU
+Content-Length: 31
+
+{"data":{"axiesEquipments":[]}}

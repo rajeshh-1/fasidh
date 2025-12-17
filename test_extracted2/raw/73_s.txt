@@ -1,0 +1,33 @@
+HTTP/1.1 200 Connection Established
+FiddlerGateway: Direct
+StartTime: 18:55:14.071
+Connection: close
+
+Encrypted HTTPS traffic flows through this CONNECT tunnel. HTTPS Decryption is enabled in Fiddler, so decrypted sessions running in this tunnel will be shown in the Web Sessions list.
+
+Secure Protocol: Tls12
+Cipher: Aes256 256bits
+Hash Algorithm: Sha384 ?bits
+Key Exchange: ECDHE_RSA (0xae06) 256bits
+
+== Server Certificate ==========
+[Subject]
+  CN=www.intel.cn, O=Intel Corporation, S=California, C=US
+
+[Issuer]
+  CN=Sectigo Public Server Authentication CA OV E36, O=Sectigo Limited, C=GB
+
+[Serial Number]
+  753DF65ECA12A4D085F5CF93DBC85A72
+
+[Not Before]
+  07/12/2025 21:00:00
+
+[Not After]
+  08/03/2026 20:59:59
+
+[Thumbprint]
+  CE21D61BA227CA6A679AC35D89E739CD1C2DD1DD
+
+[SubjectAltNames]
+www.intel.cn, akastg-cache-dev.api.intel.com, akastg-cache-int.api.intel.com, akastg-cache-int2.api.intel.com, akastg-cache-preprod.api.intel.com, akastg-cache.api.intel.com, apt.repos.intel.com, cache-int.api.intel.com, cache-int2.api.intel.com, cache-preprod.api.intel.com, cache.api.intel.com, cdn-alt.download.clearlinux.org, cdn-stg.download.clearlinux.org, cdn.download.clearlinux.org, docs.openvino.ai, download.01.org, download.clearlinux.org, fr.gamerdays.intel.ca, installer.repos.intel.com, newsroom.intel.cn, parcels.repos.intel.com, simplecore-prc.intel.cn, software.repos.intel.com, www-stg.intel.ca, www.intel.ca, www.intel.ch, www.intel.cl, www.intel.co.ae, www.intel.co.id, www.intel.co.il, www.intel.co.jp, www.intel.co.kr, www.intel.co.uk, www.intel.co.za, www.intel.com.ar, www.intel.com.au, www.intel.com.bo, www.intel.com.br, www.intel.com.co, www.intel.com.ec, www.intel.com.mx, www.intel.com.pe, www.intel.com.pr, www.intel.com.py, www.intel.com.tr, www.intel.com.tw, www.intel.com.uy, www.intel.com.ve, www.intel.de, www.intel.eg, www.intel.es, www.intel.eu, www.intel.fr, www.intel.ie, www.intel.in, www.intel.it, www.intel.la, www.intel.ma, www.intel.me, www.intel.my, www.intel.ng, www.intel.nl, www.intel.ph, www.intel.pl, www.intel.sa, www.intel.se, www.intel.sg, www.intel.ua, www.intel.vn, www.intelcapital.com, www.intelrealsense.com, www.kenya.intel.com, www.projectcircuitbreaker.com, www.thailand.intel.com, yum.repos.intel.com

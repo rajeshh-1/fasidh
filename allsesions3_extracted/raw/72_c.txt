@@ -1,0 +1,11 @@
+POST https://graphql-gateway.axieinfinity.com/graphql HTTP/1.1
+Host: graphql-gateway.axieinfinity.com
+User-Agent: UnityPlayer/2021.3.42f1 (UnityWebRequest/1.0, libcurl/8.5.0-DEV)
+Accept: */*
+Accept-Encoding: deflate, gzip
+Content-Type: application/json
+x-origins-version: 0.11.13
+X-Unity-Version: 2021.3.42f1
+Content-Length: 148
+
+{"query":"query { axiesEquipments(axieIds: [7935452,8577066,11295576,9291784,12158040,6212318]) { axieId accessories { tokenAddress attributes }}}"}

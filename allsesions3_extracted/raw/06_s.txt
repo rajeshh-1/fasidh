@@ -1,0 +1,21 @@
+HTTP/1.1 200 OK
+Content-Type: application/octet-stream
+X-GUploader-UploadID: AHVrFxOwGWk9S9Gy8oXIZHjEjycqY7nvwqyjghktyIhMCE3gjLTW8hLgGhdGn3oRA2pXexkEGL2Nsw4
+Expires: Sun, 14 Dec 2025 23:36:40 GMT
+Date: Sun, 14 Dec 2025 22:36:40 GMT
+Cache-Control: public, max-age=3600
+Last-Modified: Wed, 29 Oct 2025 04:11:03 GMT
+ETag: "cc7e64c6bc3665f3d0c72e1469b4a027"
+x-goog-generation: 1761711063140391
+x-goog-metageneration: 1
+x-goog-stored-content-encoding: identity
+x-goog-stored-content-length: 2111095
+x-goog-meta-goog-reserved-file-mtime: 1761711052
+x-goog-hash: crc32c=UF2QVA==
+x-goog-hash: md5=zH5kxrw2ZfPQxy4UabSgJw==
+x-goog-storage-class: STANDARD
+Accept-Ranges: bytes
+Content-Length: 2111095
+Server: UploadServer
+Alt-Svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+

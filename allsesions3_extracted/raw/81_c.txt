@@ -1,0 +1,14 @@
+OPTIONS https://127.0.0.1:54963/exa.language_server_pb.LanguageServerService/GetUnleashData HTTP/1.1
+Host: 127.0.0.1:54963
+Connection: keep-alive
+Accept: */*
+Access-Control-Request-Method: POST
+Access-Control-Request-Headers: connect-protocol-version,content-type,x-codeium-csrf-token
+Origin: vscode-file://vscode-app
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Antigravity/1.104.0 Chrome/138.0.7204.235 Electron/37.3.1 Safari/537.36
+Sec-Fetch-Mode: cors
+Sec-Fetch-Site: cross-site
+Sec-Fetch-Dest: empty
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US
+

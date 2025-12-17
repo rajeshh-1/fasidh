@@ -1,0 +1,11 @@
+HTTP/1.1 200 OK
+Accept-Encoding: gzip
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Origin: vscode-file://vscode-app
+Access-Control-Expose-Headers: Content-Length
+Content-Type: application/json
+Vary: Origin
+Date: Sun, 14 Dec 2025 22:37:30 GMT
+Content-Length: 732
+
+{"context":{"userId":"ya29.a0Aa7pCA8NjU62FLbgfpUEdKbywkTW_jU_O7bD1rVmvZ7j6o_FWBFf4l7RxrLA98GQ1h70vitQOEZ4M5trgNBNuO6wXSzflaLf3U5FNeJGPywG-t1MkvGje2Yn06CgUl1bk6tYHROL_28AkDLZX8iz4pjU9uXilpu4VicH0K-kk8QOQ3SgLHKfogGdYdPTZM7TbfIbvc21rnAqfQaCgYKAfYSARcSFQHGX2MigEh3E3xMVYJ5PvkYtkI1KA0213","properties":{"devMode":"false","extensionVersion":"","hasAnthropicModelAccess":"false","ide":"antigravity","ideVersion":"1.11.17","installationId":"d00ec546-d5c7-431d-a246-ff604911059d","language":"UNSPECIFIED","os":"windows","requestedModelId":"MODEL_UNSPECIFIED","userTierId":""}},"experimentConfig":{"experiments":[{"key":"API_SERVER_CLIENT_USE_HTTP_2","keyString":"API_SERVER_CLIENT_USE_HTTP_2","source":"EXPERIMENT_SOURCE_LANGUAGE_SERVER"}]}}

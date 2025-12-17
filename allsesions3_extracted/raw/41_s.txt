@@ -1,0 +1,19 @@
+HTTP/1.1 200 OK
+Date: Sun, 14 Dec 2025 22:36:43 GMT
+Content-Type: application/json; charset=utf-8
+Connection: keep-alive
+etag: W/"f51f7a4b74043a2ca64bace5c3633817"
+strict-transport-security: max-age=15724800; includeSubDomains
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-methods: GET, OPTIONS
+access-control-allow-headers: DNT,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Range,Authorization
+access-control-max-age: 1728000
+X-Frame-Options: allow-from https://play.axieinfinity.com/
+cf-cache-status: DYNAMIC
+vary: accept-encoding
+Server: cloudflare
+CF-RAY: 9ae12e824b05326e-GRU
+Content-Length: 576
+
+{"_etag":"f51f7a4b74043a2ca64bace5c3633817","_items":[{"blessingID":"atia_shrine","target":"item","items":[{"itemID":"moonshard","value":15,"unit":"pct","context":"battle_ranked_rewards"},{"itemID":"slp","value":1,"unit":"flat","context":"battle_ranked_rewards","conditions":["win","with_stamina"]},{"itemID":"slp","value":1,"unit":"flat","context":"battle_ranked_rewards","conditions":["tie","with_stamina"]}],"stack":6,"expiredAt":1765767600,"updatedAt":1765681427,"_etag":"a78a44600cb5c7f02ebb779d596a56d5"}],"_metadata":{"limit":100,"offset":0,"total":1,"hasNext":false}}

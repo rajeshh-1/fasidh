@@ -1,0 +1,33 @@
+HTTP/1.1 200 Connection Established
+FiddlerGateway: Direct
+StartTime: 18:55:13.791
+Connection: close
+
+Encrypted HTTPS traffic flows through this CONNECT tunnel. HTTPS Decryption is enabled in Fiddler, so decrypted sessions running in this tunnel will be shown in the Web Sessions list.
+
+Secure Protocol: Tls12
+Cipher: Aes128 128bits
+Hash Algorithm: Sha256 ?bits
+Key Exchange: ECDHE_RSA (0xae06) 255bits
+
+== Server Certificate ==========
+[Subject]
+  CN=contest-api.skymavis.com
+
+[Issuer]
+  CN=WE1, O=Google Trust Services, C=US
+
+[Serial Number]
+  0DE92B8417F85847111444ED0E48A50C
+
+[Not Before]
+  27/11/2025 06:29:55
+
+[Not After]
+  25/02/2026 07:29:53
+
+[Thumbprint]
+  4D589FDE2C5589762BF20D88BA03A81ED430707F
+
+[SubjectAltNames]
+contest-api.skymavis.com

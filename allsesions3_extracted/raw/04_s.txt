@@ -1,0 +1,33 @@
+HTTP/1.1 200 Connection Established
+FiddlerGateway: Direct
+StartTime: 19:36:40.196
+Connection: close
+
+Encrypted HTTPS traffic flows through this CONNECT tunnel. HTTPS Decryption is enabled in Fiddler, so decrypted sessions running in this tunnel will be shown in the Web Sessions list.
+
+Secure Protocol: Tls12
+Cipher: Aes256 256bits
+Hash Algorithm: Sha384 ?bits
+Key Exchange: ECDHE_RSA (0xae06) 255bits
+
+== Server Certificate ==========
+[Subject]
+  CN=storage.googleapis.com
+
+[Issuer]
+  CN=WR2, O=Google Trust Services, C=US
+
+[Serial Number]
+  5AE282779E7066470A795A68C559F51D
+
+[Not Before]
+  24/11/2025 05:43:28
+
+[Not After]
+  16/02/2026 05:43:27
+
+[Thumbprint]
+  AC6AB28014CDAFE72023A7800A8AAD1629F2F51C
+
+[SubjectAltNames]
+storage.googleapis.com

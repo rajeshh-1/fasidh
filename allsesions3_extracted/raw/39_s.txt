@@ -1,0 +1,19 @@
+HTTP/1.1 200 OK
+Date: Sun, 14 Dec 2025 22:36:43 GMT
+Content-Type: application/json; charset=utf-8
+Connection: keep-alive
+etag: W/"6fab137cfac5a8d08df04a7dbc08cf08"
+strict-transport-security: max-age=15724800; includeSubDomains
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-methods: GET, OPTIONS
+access-control-allow-headers: DNT,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Range,Authorization
+access-control-max-age: 1728000
+X-Frame-Options: allow-from https://play.axieinfinity.com/
+cf-cache-status: DYNAMIC
+vary: accept-encoding
+Server: cloudflare
+CF-RAY: 9ae12e824f134931-GRU
+Content-Length: 1481
+
+{"_etag":"6fab137cfac5a8d08df04a7dbc08cf08","_items":[{"eventID":"daily_1060","eventImage":{"home":"banner/bg_banner_2_years_anniversary","icon":"sticker/release.png","background":"banner/bg_banner_2_years_anniversary","backgroundItem":"general/bg_item_daily.png"},"eventType":"allow_skip","eventFrom":1765337400,"eventTo":1765942200,"requiredItem":null,"items":[{"id":1765337400,"date":1765337400,"items":[{"itemID":"random_mystic_rune_s15","quantity":1}],"redemptionItems":[{"itemID":"slp","quantity":25}]},{"id":1765423800,"date":1765423800,"items":[{"itemID":"selection_epic_rune_s15","quantity":2}],"redemptionItems":[{"itemID":"slp","quantity":25}]},{"id":1765510200,"date":1765510200,"items":[{"itemID":"selection_mystic_rune_s15","quantity":1}],"redemptionItems":[{"itemID":"slp","quantity":25}]},{"id":1765596600,"date":1765596600,"items":[{"itemID":"selection_mystic_charm_s15","quantity":1}],"redemptionItems":[{"itemID":"slp","quantity":25}]},{"id":1765683000,"date":1765683000,"items":[{"itemID":"gem","quantity":100}],"redemptionItems":[{"itemID":"slp","quantity":25}]},{"id":1765769400,"date":1765769400,"items":[{"itemID":"selection_mystic_charm_s15","quantity":1}],"redemptionItems":[{"itemID":"slp","quantity":25}]},{"id":1765855800,"date":1765855800,"items":[{"itemID":"selection_mystic_rune_s15","quantity":1}],"redemptionItems":[{"itemID":"slp","quantity":25}]}],"_etag":"a483a0b379769bea7ec9503a8ac0c1e1"}],"_metadata":{"limit":1,"offset":0,"hasNext":false}}

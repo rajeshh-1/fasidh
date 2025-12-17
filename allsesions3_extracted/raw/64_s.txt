@@ -1,0 +1,19 @@
+HTTP/1.1 200 OK
+Date: Sun, 14 Dec 2025 22:36:44 GMT
+Content-Type: application/json; charset=utf-8
+Connection: keep-alive
+etag: W/"703e4f6a865a1b6594d7a06c5b81fa7e"
+strict-transport-security: max-age=15724800; includeSubDomains
+access-control-allow-origin: *
+access-control-allow-credentials: true
+access-control-allow-methods: GET, OPTIONS
+access-control-allow-headers: DNT,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Range,Authorization
+access-control-max-age: 1728000
+X-Frame-Options: allow-from https://play.axieinfinity.com/
+cf-cache-status: DYNAMIC
+vary: accept-encoding
+Server: cloudflare
+CF-RAY: 9ae12e8b7c588828-GRU
+Content-Length: 111
+
+{"userID":"1f05d065-7a21-68a2-8de0-791117d4fed7","acensionLevel":1,"_etag":"703e4f6a865a1b6594d7a06c5b81fa7e"}

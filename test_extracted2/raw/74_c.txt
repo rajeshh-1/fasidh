@@ -1,0 +1,13 @@
+POST https://cache.api.intel.com/ium/v3/updatesearch/?body-hash=53665e6399256264dc028b9c1e50fea0c5542152b790f98076b880f86e9c1a490035ac5f754ffad536606d8bce1e4697039486ce12057bb827ff805a83c9beda&environment=c14dd367-04ef-4d22-b524-f87e2a01dbaf HTTP/1.1
+Host: cache.api.intel.com
+User-Agent: python-requests/2.32.3
+Accept-Encoding: gzip, deflate
+Accept: */*
+Connection: keep-alive
+Content-type: application/json
+Accept-Language: en
+api_key: njgkj8c62euxvk5g57sq9kmskhnxzbp7
+x-api-key: njgkj8c62euxvk5g57sq9kmskhnxzbp7
+Content-Length: 892
+
+{"asset_data": [{"id": "ef1526ef-396a-4eb3-9869-79ec77c3715b", "version": "20411085"}], "shared_data": {"OS.Locale": "en-us", "OS.Version": "10.0.19045", "OS.Arch": "", "System.Manufacturer": "Dell Inc.", "System.Vendor": "Dell Inc.", "System.ProcessorId": "BFEBFBFF000906EA", "System.ProcessorName": "Intel(R) Core(TM) i5-9300H CPU @ 2.40GHz", "WIDI.AdapterModel": "", "WIDI.AppVersion": "", "WIDI.FWVersion": "", "Graphics.DriverVersion": "30.0.101.1338", "Graphics.MatchingID": "PCI\\VEN_8086&DEV_3E9B&SUBSYS_09491028", "Graphics.DriverProviderName": "INTEL CORPORATION", "Graphics.HardwareID": "PCI\\VEN_8086&DEV_3E9B&SUBSYS_09491028&REV_00", "Graphics.PCReleaseMajor": "15", "Graphics.PCReleaseMinor": "49", "WiFi.HardwareID": "", "WiFi.DriverProviderName": "", "WiFi.DriverVersion": "", "WiFi.BundleVersion": "", "OEM.InstallCriticalDrivers": "False", "Custom.SURVersion": "2.4.11085"}}
