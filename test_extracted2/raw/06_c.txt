@@ -1,9 +1,0 @@
-GET https://storage.googleapis.com/sm-prod-origin-assets/origin/config/production.json?v=134102229068973274 HTTP/1.1
-Host: storage.googleapis.com
-User-Agent: UnityPlayer/2021.3.42f1 (UnityWebRequest/1.0, libcurl/8.5.0-DEV)
-Accept: */*
-Accept-Encoding: deflate, gzip
-Content-Type: application/json
-x-origins-version: 0.11.13
-X-Unity-Version: 2021.3.42f1
-

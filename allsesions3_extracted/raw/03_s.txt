@@ -1,8 +1,0 @@
-HTTP/1.1 200 Connection Established
-FiddlerGateway: Direct
-StartTime: 19:36:38.845
-Connection: close
-
-fiddler.network.https> HTTPS handshake to relay-93a687d9.net.anydesk.com (for #3) failed. System.Security.Authentication.AuthenticationException Falha a uma chamada a SSPI, consulte a exceção interna. < Mensagem recebida inesperada ou formatada incorretamente
-
-Win32 (SChannel) Native Error Code: 0x80090326
